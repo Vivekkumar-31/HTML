@@ -1,0 +1,71 @@
+@font-face {
+    font-family: v;
+    src: url(./sf-pro-icons_light.woff2);
+}
+
+
+ *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#nav{
+    height: 7%;
+    width: 100%;
+    font-size: 90px;
+    
+    color:white;
+    background-color: rgb(0, 0, 0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 70px;
+}
+#nav h4{
+    font-weight: 200;
+}
+#center{
+  height: 93%;
+  width: 100%;
+ background-image: url(https://www.apple.com/v/iphone-air/b/images/overview/welcome/hero_endframe__e89wrlp1kjee_medium_2x.jpg);
+  text-align: center;
+  padding: 400px;
+  background-size:cover ;
+  background-position: center;
+ 
+
+}
+#center h1{
+    color: rgb(15, 13, 13);
+    font-size: 300px;
+    font-weight: 900;
+    font-family: v;
+    
+}
+#center p{
+    color: rgb(8, 3, 3);
+    font-size: 100px;
+    font-weight: 400;
+   
+}
+#link{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    padding: 60px;
+}
+#link button{
+    background-color: rgb(181, 167, 218);
+    color: black;
+    padding: 20px 40px;
+    border-radius: 50px;
+    font-size: 60px;
+    border: none;
+ 
+}

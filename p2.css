@@ -1,0 +1,99 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    
+}
+html, body{
+    height: 100%;
+    height: 100%;
+}
+#main{
+    width: 100%;
+    height: 100%;
+    background-color: rgb(109, 12, 12);
+}
+ #nav{
+padding: 90px 100px;
+ } 
+
+#nav a{
+    color:white;
+    font-size: 70px; 
+    margin-right: 60px;
+    text-decoration: none;
+}
+#main> h1{
+    font-size: 900px;
+    font-weight: 500;
+   
+    display: flex;
+    justify-content: center;
+
+}
+#btmleft{
+    width: 300px;
+    position: absolute;
+    bottom:10% ;
+    left: 4%;
+   
+} 
+#btmleft h3{
+    font-size: 40px;    
+}
+#btmleft p{
+    font-size: 28px;
+    margin-top:20px ;
+}
+
+#btmleft h4{
+margin-top: 50px;
+font-size: 40px;
+}
+#btmleft p{
+    font-size: 28px;
+    margin-top: 10px;
+}
+#bottombar{
+    display: flex;
+    justify-content: space-between;
+    position: absolute;
+    width: 100%;
+    bottom: 0;
+    left: 0;
+    font-size: 50px;
+    color: white;
+    padding: 90px 110px;
+}
+#bottombar a{
+    color:white;
+    text-decoration: none;
+    font-size: 70px;
+}
+#main>img{
+    position: absolute;
+}  
+#first {
+    
+    top: 32%;
+    left: 65%;
+    height: 1500px;
+    width: 1200px;
+}
+#second{
+    height: 1500px;
+    width: 1200px;
+    top: 51%;
+    left: 49%;
+}
+ #thired{
+     height: 1500px;
+    width: 1200px;
+    top: 37%;
+    left: 30%;
+}
+ 
+
+
+ 

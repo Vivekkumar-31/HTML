@@ -1,0 +1,39 @@
+@font-face {
+    font-family: ninja;
+    src: url(./Fantasm\ and\ Secrets.ttf);
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+#main{
+    height: 100%;
+    width: 100%;
+background-image: url(https://i.pinimg.com/1200x/1f/81/c8/1f81c8c87c794cbfb15292005306bec5.jpg);
+background-size:cover ;
+background-position: center;
+text-align: center;
+padding: 300px;
+}
+h1{
+   font-size: 350px;
+   color: rgb(6, 43, 103);
+   font-family: ninja;
+   font-weight: 500;
+}
+button{
+    font-size: 50px;
+    padding: 30px 40px;
+    background-color:#4C6C8D;
+    color: white;
+   
+    font-weight: 400px;
+
+}
+  
